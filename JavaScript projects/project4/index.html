@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="data:,">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../src/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<style>
+    .er{
+        outline-offset: 4px;
+        outline: 2px solid #d32f2f;
+    }
+    .back{
+        background-color: #6200ea;
+        padding:10px 20px 10px 20px
+    }
+
+    button:hover {
+        background-color: #3700b3;
+        
+    }
+    .hidden{
+        display: none;
+    }
+    .para{
+        color:rgba(255, 0, 0, 0.728);
+ 
+    }
+    .btnn{
+    height: 25px;
+    width:60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    background-color: #d32f2f;
+    border-radius: 5px;
+    color: white;
+    }
+
+    .btnn:hover {
+    background-color: #b71c1c;
+    }
+
+    #abc{
+        overflow: visible;
+        display: flex;
+        width:auto;
+        height: auto;
+        padding: 5px 10px;
+        justify-content: space-between;
+        min-width: 350px;
+        border-radius: 10px !important;
+        margin-bottom: 5px;
+    }
+</style>
+<body id="bd" class="w-screen h-screen bg-gray-950 flex flex-col items-center justify-center text-white">
+    <div class="w-auto h-auto gap-2 font-bold bg-gray-800 flex flex-col items-center justify-center p-10 rounded-md text-white">
+        <h1 class="text-3xl mb-10">Expense Tracker</h1>
+        <div class="flex items-center relative justify-center mb-10 gap-3 h-auto w-auto">
+            <div class="flex relative flex-col h-auto w-auto">
+                <input id="name" class="bg-gray-700 top relative p-3 text-xl min-h-10 font-normal pl-10 focus:outline-none rounded-md" type="text" placeholder="Expense name">
+                <p class="hidden para items-start absolute left-0 mt-16 p-none">expense name can't be empty!</p>
+            </div>
+             <div class="flex relative flex-col h-auto w-auto">
+                <input id="amount" class="bg-gray-700 p-3 text-xl font-normal pl-10 focus:outline-none rounded-md" type="text" placeholder="Amount">
+                <p class="hidden para items-start absolute left-0 mt-16 p-none">Expense Amount can't be empty!</p>
+            </div>
+            <button id="addbtn" class="back h-auto w-auto rounded-md">Add<br>Expense</button>
+        </div>    
+        <h2 class="text-2xl">Expenses</h2>
+        <div id="items" class="rounded-md">
+            
+        </div>
+        <div class="text-xl">
+            Total: $<span id="show">0.00</span>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

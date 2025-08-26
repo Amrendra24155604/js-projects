@@ -1,0 +1,70 @@
+1.ABOUT DOM
+add Dom conted loaded event listener so that the script.js executes only when the html content is fully loaded
+
+2.STORE THE INPUTS
+store the inputs wherever required
+
+3.local storage only takes input from json file and so u need to stringify it as it does not take any other data
+value other than it
+
+4.parse changes data from local storage from string to original datatype
+
+5. li.addEventListener('click',(e) =>{             //click gets stored in an e object and is afterwards used to check where the click occurred
+            if(e.target.tagName ==='BUTTON') return     //if click was on the button
+            t.iscompleted=!t.iscompleted      
+            li.classList.toggle("completed")
+            saveTasks()
+        })
+
+        completed class gives a line-through
+        e.target.tagName gives if event's(click) target was an element with tag name as specified(button here)
+
+6(imp).
+save the tasks to local storage 
+at starting take the values back from local storage using a loop
+remove from local storage using li.remove()
+after this call saveTasks to store the array once again
+
+
+
+
+
+STEPS TAKEN TO MAKE THE TO-DO listener
+1.grabbing and storing the elements
+2.create an array 
+3.when someone clicks add button , store the value of the input tag in a variable
+also create saveTasks() and renderTasks()
+4.create its object
+5.saVE task in the array 
+6.call saveTasks()
+
+
+
+saveTasks()
+this function stores the value in the local storage
+
+
+renderTasks(t)
+this function does all the important work of making the new list item
+
+
+
+
+
+
+
+
+
+Structured & Efficient
+- JSON stores data in key-value pairs, making it much easier to access specific information compared to plain text.
+- Example response:
+{
+  "city": "Tokyo",
+  "temperature": 22,
+  "condition": "Cloudy"
+}
+- Instead of manually extracting data, you can simply use:
+console.log(data.city); // Outputs: Tokyo
+
+
+

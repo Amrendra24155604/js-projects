@@ -1,0 +1,92 @@
+Once you have added an event listener in JavaScript, you can execute any custom code in response to the event. Here's what you can do after adding an event listener:
+
+
+
+✅ 1. Handle User Interactions
+
+Detect clicks, key presses, mouse moves, etc.
+
+
+button.addEventListener('click', () => {
+  alert('Button clicked!');
+});
+
+
+
+
+✅ 2. Modify the DOM
+
+Change text, styles, or elements dynamically.
+
+
+div.addEventListener('click', () => {
+  div.textContent = 'You clicked me!';
+  div.style.color = 'blue';
+});
+
+
+
+✅ 3. Validate Form Inputs
+
+form.addEventListener('submit', (e) => {
+  if (input.value === '') {
+    e.preventDefault(); // Stop form from submitting
+    alert('Please fill out the field.');
+  }
+});
+
+
+
+
+✅ 4. Animate Elements
+
+box.addEventListener('mouseover', () => {
+  box.style.transform = 'scale(1.2)';
+});
+
+
+
+
+✅ 5. Make API Calls (AJAX / Fetch)
+
+button.addEventListener('click', () => {
+  fetch('/api/data')
+    .then(res => res.json())
+    .then(data => console.log(data));
+});
+
+
+
+
+✅ 6. Store or Retrieve Data (Local Storage)
+
+button.addEventListener('click', () => {
+  localStorage.setItem('name', 'John');
+});
+
+
+
+
+✅ 7. Play or Pause Media
+
+playBtn.addEventListener('click', () => {
+  video.play();
+});
+pauseBtn.addEventListener('click', () => {
+  video.pause();
+});
+
+
+
+
+✅ 8. Control Event Flow
+
+Use event.stopPropagation() or event.preventDefault() to manage behavior.
+
+
+link.addEventListener('click', (e) => {
+  e.preventDefault(); // Stop link from navigating
+  alert('Link was clicked, but not followed.');
+});
+
+
